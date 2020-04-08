@@ -17,8 +17,8 @@ For now this is a headless backend without any UI. When we integrate it as the s
 ## API Documentation
 The server will be given a URL to a video file and not the file itself. The server might need to download the file if it needs to operate on the file. 
 
-1. Upload Endpoint (/api/upload)
-This endpoint will be used to add video to our server
+1. Upload Endpoint (/api/upload) - This endpoint will be used to add video to our server. 
+
 Sample Code to upload a video to the server (via url)
 ```
 import requests
@@ -35,8 +35,8 @@ response = requests.request("POST", url, data = payload)
 
 print(response.text.encode('utf8'))
 ```
-2. Search Endpoint (/api/search)
-Sample Code to search for a duplicate video (via url)
+2. Search Endpoint (/api/search) - Sample Code to search for a duplicate video (via url)
+
 This will return matching doc ids of the duplicates
 ```
 import requests
