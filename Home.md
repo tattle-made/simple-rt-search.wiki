@@ -1,4 +1,4 @@
-# ## Duplicate Video Search 
+# Duplicate Video Search 
 
 Tattle Khoj supports searching via images: https://services.tattle.co.in/khoj/
 The search surfaces stories from Fact checking sites if they contain images similar to the one being searched for.
