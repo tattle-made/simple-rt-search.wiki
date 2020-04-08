@@ -41,7 +41,7 @@ This will return matching doc ids of the duplicates
 ```
 import requests
 
-url = "SERVER_URL/upload"
+url = "SERVER_URL/search"
 
 payload = { 
 	"url": IMAGE_URL,
